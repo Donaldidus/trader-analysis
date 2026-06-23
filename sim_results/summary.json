@@ -1,0 +1,84 @@
+{
+  "config": {
+    "db_path": "price_history_detailed.db",
+    "csv_path": "model_trading_history.csv",
+    "symbol": "SpotCrude",
+    "start_balance": 60000.0,
+    "leverage": 10.0,
+    "eur_per_usd": 0.91,
+    "stop_out_level": 0.5,
+    "min_lot": 0.01,
+    "lot_step": 0.01,
+    "max_lot": 50.0,
+    "bucket_edges": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.4,
+      null
+    ],
+    "window_start": "2026-05-25",
+    "window_end": "2026-06-12",
+    "step_seconds": 1,
+    "gap_seconds": 300,
+    "n_runs": 1000,
+    "base_seed": 12345,
+    "n_workers": 0,
+    "metrics_csv": "sim_results/run_metrics.csv",
+    "summary_json": "sim_results/summary.json",
+    "example_timeseries_csv": "sim_results/example_timeseries.csv",
+    "timeseries_every": 60
+  },
+  "n_runs": 1000,
+  "blow_up_rate": 0.0,
+  "n_blew_up": 0,
+  "final_equity_eur": {
+    "mean": 70859.96,
+    "min": 52852.61,
+    "max": 76896.5,
+    "p5": 65252.2,
+    "p25": 69642.87,
+    "p50": 71410.5,
+    "p75": 72735.62,
+    "p95": 74508.14
+  },
+  "final_balance_eur": {
+    "mean": 75004.62,
+    "min": 71826.96,
+    "max": 80188.38,
+    "p5": 73255.58,
+    "p25": 74141.39,
+    "p50": 74853.24,
+    "p75": 75745.57,
+    "p95": 77359.09
+  },
+  "return_pct": {
+    "mean": 18.1,
+    "min": -11.912,
+    "max": 28.161,
+    "p5": 8.75,
+    "p25": 16.07,
+    "p50": 19.02,
+    "p75": 21.23,
+    "p95": 24.18
+  },
+  "peak_open_positions": {
+    "mean": 100.3,
+    "max": 126,
+    "p5": 87.0,
+    "p25": 94.0,
+    "p50": 100.0,
+    "p75": 106.0,
+    "p95": 115.05
+  },
+  "peak_margin_utilization": {
+    "mean": 0.477,
+    "max": 1.006
+  },
+  "open_positions_end": {
+    "mean": 58.1,
+    "max": 82
+  },
+  "blocked_by_margin_mean": 0.0
+}
